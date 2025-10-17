@@ -1,0 +1,14 @@
+#Node.js dependiences
+node_modules/
+
+#enviroment variables
+.env
+
+#logs
+logs
+*.log
+npm-debug.log*
+
+#os generated files
+.DS_Store
+Thumbs.db
